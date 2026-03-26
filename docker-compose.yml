@@ -1,0 +1,27 @@
+services:
+  mysql:
+    image: 'mysql/mysql-server:8.0'
+    ports:
+      - '3307:3306'
+    environment:
+      MYSQL_ROOT_PASSWORD: '${DB_PASSWORD:-@D4i9e5g7o15}'
+      MYSQL_ROOT_HOST: '%'
+      MYSQL_DATABASE: '${DB_DATABASE:-subly}'
+    volumes:
+      - 'subly-mysql:/var/lib/mysql'
+    networks:
+      - subly
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD 2>/dev/null"]
+      retries: 5
+      timeout: 5s
+      interval: 10s
+      start_period: 30s
+
+networks:
+  subly:
+    driver: bridge
+
+volumes:
+  subly-mysql:
+    driver: local
