@@ -628,17 +628,13 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 ## 👥 Autores
 
-- **Seu Nome** - *Trabalho Inicial*
+- **Diego Garcia**
 
 ## 🙏 Agradecimentos
 
 - [Taylor Otwell](https://github.com/taylorotwell) - Laravel
 - [Stripe](https://stripe.com) - Pagamentos
 - [Livewire](https://livewire.laravel.com) - Componentes reativos
-
-## 📞 Suporte
-
-Para suporte, envie um email para suporte@seu-email.com ou abra uma issue no GitHub.
 
 ## 🗺️ Roadmap
 
@@ -652,7 +648,6 @@ Para suporte, envie um email para suporte@seu-email.com ou abra uma issue no Git
 
 ---
 
-**Última atualização:** 25 de Março de 2026
+**Última atualização:** 26 de Março de 2026
 
-Made with ❤️ by [Seu Time]
-
+Made with ❤️ by Nexora
